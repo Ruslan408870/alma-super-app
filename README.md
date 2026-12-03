@@ -3,7 +3,7 @@
 MVP супер-приложения для Алматы: услуги, транспорт, события и счета с одного кошелька. Весь проект — один HTML-файл без сборки и серверной части.
 
 **Демо:** [https://alma-super-app.vercel.app](https://alma-super-app.vercel.app)
-**Демо-видео:** [Ссылка на видео на YouTube или Google Диске]
+
 
 ## Возможности
 
@@ -46,4 +46,4 @@ HTML, CSS и JavaScript без библиотек, шрифт Onest, SVG для 
 
 ## Автор
 
-[Имя автора], GitHub: Ruslan408870
+[Zubov Ruslan], GitHub: Ruslan408870
